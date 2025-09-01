@@ -1,0 +1,463 @@
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.UI.exe
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.UI.deps.json
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.UI.runtimeconfig.json
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.UI.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.UI.pdb
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Azure.Core.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Azure.Identity.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Humanizer.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Build.Locator.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Identity.Client.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Mono.TextTemplating.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\System.ClientModel.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\System.Composition.AttributedModel.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\System.Composition.Convention.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\System.Composition.Hosting.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\System.Composition.Runtime.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\System.Composition.TypedParts.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\System.Memory.Data.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\System.Runtime.Caching.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.Application.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.Domain.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.Infrastructure.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.Application.pdb
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.Infrastructure.pdb
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.Domain.pdb
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.csproj.AssemblyReference.cache
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.Form1.resources
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.csproj.GenerateResource.cache
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.AssemblyInfoInputs.cache
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.AssemblyInfo.cs
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.csproj.CoreCompileInputs.cache
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\Inventar.7BFCA7B8.Up2Date
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\refint\InventarioRaju.UI.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.pdb
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.genruntimeconfig.cache
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\ref\InventarioRaju.UI.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.UI.exe
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.UI.deps.json
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.UI.runtimeconfig.json
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.UI.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.UI.pdb
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Azure.Core.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Azure.Identity.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Humanizer.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Build.Locator.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Data.SqlClient.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.EntityFrameworkCore.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.Json.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.DependencyModel.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.Logging.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.Options.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.Primitives.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Identity.Client.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.SqlServer.Server.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Mono.TextTemplating.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\System.ClientModel.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\System.Composition.AttributedModel.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\System.Composition.Convention.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\System.Composition.Hosting.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\System.Composition.Runtime.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\System.Composition.TypedParts.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\System.Memory.Data.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\System.Runtime.Caching.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.Application.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.Domain.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.Infrastructure.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.Application.pdb
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.Infrastructure.pdb
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.Domain.pdb
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.csproj.AssemblyReference.cache
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.Form1.resources
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.csproj.GenerateResource.cache
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.GeneratedMSBuildEditorConfig.editorconfig
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.AssemblyInfoInputs.cache
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.AssemblyInfo.cs
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.csproj.CoreCompileInputs.cache
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\Inventar.7BFCA7B8.Up2Date
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\refint\InventarioRaju.UI.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.pdb
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.genruntimeconfig.cache
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\ref\InventarioRaju.UI.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.csproj.AssemblyReference.cache
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.Properties.Resources.resources
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.csproj.GenerateResource.cache
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.GeneratedMSBuildEditorConfig.editorconfig
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.AssemblyInfoInputs.cache
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.AssemblyInfo.cs
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.csproj.CoreCompileInputs.cache
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.UI.exe
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\rajusettings.json
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.UI.deps.json
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.UI.runtimeconfig.json
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.UI.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.UI.pdb
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Azure.Core.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Azure.Identity.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Humanizer.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Build.Locator.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Data.SqlClient.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.EntityFrameworkCore.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.Json.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.DependencyModel.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.Logging.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.Options.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Extensions.Primitives.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Identity.Client.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Microsoft.SqlServer.Server.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\Mono.TextTemplating.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\System.ClientModel.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\System.Composition.AttributedModel.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\System.Composition.Convention.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\System.Composition.Hosting.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\System.Composition.Runtime.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\System.Composition.TypedParts.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\System.Memory.Data.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\System.Runtime.Caching.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.Application.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.Common.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.Domain.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.Infrastructure.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.Application.pdb
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.Common.pdb
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.Infrastructure.pdb
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\bin\Debug\net9.0-windows\InventarioRaju.Domain.pdb
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\Inventar.7BFCA7B8.Up2Date
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\refint\InventarioRaju.UI.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.pdb
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.genruntimeconfig.cache
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\ref\InventarioRaju.UI.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.CategoriaUI_Detalle.resources
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.CategoriaUI.resources
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.MarcaUI_Detalle.resources
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.MarcaUI.resources
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.UbicacionUI_Detalle.resources
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.UbicacionUI.resources
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.ProductoUI.resources
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.ProductoUI_Detalle.resources
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.MovimientoUI_Detalle.resources
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.MovimientoUI.resources
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.EmpleadoUI_Detalle.resources
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.EmpleadoUI.resources
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.ProveedorUI_Detalle.resources
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.ProveedorUI.resources
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.UsuarioUI_Detalle.resources
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.UI\obj\Debug\net9.0-windows\InventarioRaju.UI.UsuarioUI.resources

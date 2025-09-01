@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="CategoriaUI-Detalle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CategoriaUI.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="EmpleadoUI-Detalle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="EmpleadoUI.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MarcaUI-Detalle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MarcaUI.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MovimientoUI-Detalle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MovimientoUI.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ProductoUI-Detalle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ProductoUI.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ProveedorUI-Detalle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ProveedorUI.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UbicacionUI-Detalle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UbicacionUI.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UsuarioUI-Detalle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UsuarioUI.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

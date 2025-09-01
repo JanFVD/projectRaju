@@ -1,0 +1,202 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Henry\\Downloads\\InventarioRaju\\InventarioRaju\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB789B8-9A90-4CA3-A8B6-1DAC16A53EE4}|InventarioRaju.UI\\InventarioRaju.UI.csproj|c:\\users\\henry\\downloads\\inventarioraju\\inventarioraju\\inventarioraju.ui\\rajusettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6DB789B8-9A90-4CA3-A8B6-1DAC16A53EE4}|InventarioRaju.UI\\InventarioRaju.UI.csproj|solutionrelative:inventarioraju.ui\\rajusettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFF70441-EC94-4A12-B7A0-D56702040BD1}|InventarioRaju.Infrastructure\\InventarioRaju.Infrastructure.csproj|c:\\users\\henry\\downloads\\inventarioraju\\inventarioraju\\inventarioraju.infrastructure\\contex\\inventariorajucontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFF70441-EC94-4A12-B7A0-D56702040BD1}|InventarioRaju.Infrastructure\\InventarioRaju.Infrastructure.csproj|solutionrelative:inventarioraju.infrastructure\\contex\\inventariorajucontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFF70441-EC94-4A12-B7A0-D56702040BD1}|InventarioRaju.Infrastructure\\InventarioRaju.Infrastructure.csproj|c:\\users\\henry\\downloads\\inventarioraju\\inventarioraju\\inventarioraju.infrastructure\\contex\\inventariorajucontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFF70441-EC94-4A12-B7A0-D56702040BD1}|InventarioRaju.Infrastructure\\InventarioRaju.Infrastructure.csproj|solutionrelative:inventarioraju.infrastructure\\contex\\inventariorajucontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6232AA6F-831B-42F9-B811-983608E7EB6C}|InventarioRaju.Domain\\InventarioRaju.Domain.csproj|c:\\users\\henry\\downloads\\inventarioraju\\inventarioraju\\inventarioraju.domain\\entities\\detallesalida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6232AA6F-831B-42F9-B811-983608E7EB6C}|InventarioRaju.Domain\\InventarioRaju.Domain.csproj|solutionrelative:inventarioraju.domain\\entities\\detallesalida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6232AA6F-831B-42F9-B811-983608E7EB6C}|InventarioRaju.Domain\\InventarioRaju.Domain.csproj|c:\\users\\henry\\downloads\\inventarioraju\\inventarioraju\\inventarioraju.domain\\entities\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6232AA6F-831B-42F9-B811-983608E7EB6C}|InventarioRaju.Domain\\InventarioRaju.Domain.csproj|solutionrelative:inventarioraju.domain\\entities\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6232AA6F-831B-42F9-B811-983608E7EB6C}|InventarioRaju.Domain\\InventarioRaju.Domain.csproj|c:\\users\\henry\\downloads\\inventarioraju\\inventarioraju\\inventarioraju.domain\\entities\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6232AA6F-831B-42F9-B811-983608E7EB6C}|InventarioRaju.Domain\\InventarioRaju.Domain.csproj|solutionrelative:inventarioraju.domain\\entities\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6232AA6F-831B-42F9-B811-983608E7EB6C}|InventarioRaju.Domain\\InventarioRaju.Domain.csproj|c:\\users\\henry\\downloads\\inventarioraju\\inventarioraju\\inventarioraju.domain\\entities\\ubicacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6232AA6F-831B-42F9-B811-983608E7EB6C}|InventarioRaju.Domain\\InventarioRaju.Domain.csproj|solutionrelative:inventarioraju.domain\\entities\\ubicacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6232AA6F-831B-42F9-B811-983608E7EB6C}|InventarioRaju.Domain\\InventarioRaju.Domain.csproj|c:\\users\\henry\\downloads\\inventarioraju\\inventarioraju\\inventarioraju.domain\\entities\\movimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6232AA6F-831B-42F9-B811-983608E7EB6C}|InventarioRaju.Domain\\InventarioRaju.Domain.csproj|solutionrelative:inventarioraju.domain\\entities\\movimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6232AA6F-831B-42F9-B811-983608E7EB6C}|InventarioRaju.Domain\\InventarioRaju.Domain.csproj|c:\\users\\henry\\downloads\\inventarioraju\\inventarioraju\\inventarioraju.domain\\entities\\marca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6232AA6F-831B-42F9-B811-983608E7EB6C}|InventarioRaju.Domain\\InventarioRaju.Domain.csproj|solutionrelative:inventarioraju.domain\\entities\\marca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6232AA6F-831B-42F9-B811-983608E7EB6C}|InventarioRaju.Domain\\InventarioRaju.Domain.csproj|c:\\users\\henry\\downloads\\inventarioraju\\inventarioraju\\inventarioraju.domain\\entities\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6232AA6F-831B-42F9-B811-983608E7EB6C}|InventarioRaju.Domain\\InventarioRaju.Domain.csproj|solutionrelative:inventarioraju.domain\\entities\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "rajusettings.json",
+              "DocumentMoniker": "C:\\Users\\Henry\\Downloads\\InventarioRaju\\InventarioRaju\\InventarioRaju.UI\\rajusettings.json",
+              "RelativeDocumentMoniker": "InventarioRaju.UI\\rajusettings.json",
+              "ToolTip": "C:\\Users\\Henry\\Downloads\\InventarioRaju\\InventarioRaju\\InventarioRaju.UI\\rajusettings.json",
+              "RelativeToolTip": "InventarioRaju.UI\\rajusettings.json",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-12T19:07:01.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InventarioRajuContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Henry\\Downloads\\InventarioRaju\\InventarioRaju\\InventarioRaju.Infrastructure\\Contex\\InventarioRajuContextFactory.cs",
+              "RelativeDocumentMoniker": "InventarioRaju.Infrastructure\\Contex\\InventarioRajuContextFactory.cs",
+              "ToolTip": "C:\\Users\\Henry\\Downloads\\InventarioRaju\\InventarioRaju\\InventarioRaju.Infrastructure\\Contex\\InventarioRajuContextFactory.cs",
+              "RelativeToolTip": "InventarioRaju.Infrastructure\\Contex\\InventarioRajuContextFactory.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T19:04:57.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InventarioRajuContext.cs",
+              "DocumentMoniker": "C:\\Users\\Henry\\Downloads\\InventarioRaju\\InventarioRaju\\InventarioRaju.Infrastructure\\Contex\\InventarioRajuContext.cs",
+              "RelativeDocumentMoniker": "InventarioRaju.Infrastructure\\Contex\\InventarioRajuContext.cs",
+              "ToolTip": "C:\\Users\\Henry\\Downloads\\InventarioRaju\\InventarioRaju\\InventarioRaju.Infrastructure\\Contex\\InventarioRajuContext.cs",
+              "RelativeToolTip": "InventarioRaju.Infrastructure\\Contex\\InventarioRajuContext.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA0wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T19:04:17.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DetalleSalida.cs",
+              "DocumentMoniker": "C:\\Users\\Henry\\Downloads\\InventarioRaju\\InventarioRaju\\InventarioRaju.Domain\\Entities\\DetalleSalida.cs",
+              "RelativeDocumentMoniker": "InventarioRaju.Domain\\Entities\\DetalleSalida.cs",
+              "ToolTip": "C:\\Users\\Henry\\Downloads\\InventarioRaju\\InventarioRaju\\InventarioRaju.Domain\\Entities\\DetalleSalida.cs",
+              "RelativeToolTip": "InventarioRaju.Domain\\Entities\\DetalleSalida.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA9wBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T18:50:07.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\Henry\\Downloads\\InventarioRaju\\InventarioRaju\\InventarioRaju.Domain\\Entities\\Usuario.cs",
+              "RelativeDocumentMoniker": "InventarioRaju.Domain\\Entities\\Usuario.cs",
+              "ToolTip": "C:\\Users\\Henry\\Downloads\\InventarioRaju\\InventarioRaju\\InventarioRaju.Domain\\Entities\\Usuario.cs",
+              "RelativeToolTip": "InventarioRaju.Domain\\Entities\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T18:29:35.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Marca.cs",
+              "DocumentMoniker": "C:\\Users\\Henry\\Downloads\\InventarioRaju\\InventarioRaju\\InventarioRaju.Domain\\Entities\\Marca.cs",
+              "RelativeDocumentMoniker": "InventarioRaju.Domain\\Entities\\Marca.cs",
+              "ToolTip": "C:\\Users\\Henry\\Downloads\\InventarioRaju\\InventarioRaju\\InventarioRaju.Domain\\Entities\\Marca.cs",
+              "RelativeToolTip": "InventarioRaju.Domain\\Entities\\Marca.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T18:28:51.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Ubicacion.cs",
+              "DocumentMoniker": "C:\\Users\\Henry\\Downloads\\InventarioRaju\\InventarioRaju\\InventarioRaju.Domain\\Entities\\Ubicacion.cs",
+              "RelativeDocumentMoniker": "InventarioRaju.Domain\\Entities\\Ubicacion.cs",
+              "ToolTip": "C:\\Users\\Henry\\Downloads\\InventarioRaju\\InventarioRaju\\InventarioRaju.Domain\\Entities\\Ubicacion.cs",
+              "RelativeToolTip": "InventarioRaju.Domain\\Entities\\Ubicacion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T18:22:41.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Users\\Henry\\Downloads\\InventarioRaju\\InventarioRaju\\InventarioRaju.Domain\\Entities\\Categoria.cs",
+              "RelativeDocumentMoniker": "InventarioRaju.Domain\\Entities\\Categoria.cs",
+              "ToolTip": "C:\\Users\\Henry\\Downloads\\InventarioRaju\\InventarioRaju\\InventarioRaju.Domain\\Entities\\Categoria.cs",
+              "RelativeToolTip": "InventarioRaju.Domain\\Entities\\Categoria.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T17:19:41.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Empleado.cs",
+              "DocumentMoniker": "C:\\Users\\Henry\\Downloads\\InventarioRaju\\InventarioRaju\\InventarioRaju.Domain\\Entities\\Empleado.cs",
+              "RelativeDocumentMoniker": "InventarioRaju.Domain\\Entities\\Empleado.cs",
+              "ToolTip": "C:\\Users\\Henry\\Downloads\\InventarioRaju\\InventarioRaju\\InventarioRaju.Domain\\Entities\\Empleado.cs",
+              "RelativeToolTip": "InventarioRaju.Domain\\Entities\\Empleado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T18:50:15.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Movimiento.cs",
+              "DocumentMoniker": "C:\\Users\\Henry\\Downloads\\InventarioRaju\\InventarioRaju\\InventarioRaju.Domain\\Entities\\Movimiento.cs",
+              "RelativeDocumentMoniker": "InventarioRaju.Domain\\Entities\\Movimiento.cs",
+              "ToolTip": "C:\\Users\\Henry\\Downloads\\InventarioRaju\\InventarioRaju\\InventarioRaju.Domain\\Entities\\Movimiento.cs",
+              "RelativeToolTip": "InventarioRaju.Domain\\Entities\\Movimiento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T18:50:26.336Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

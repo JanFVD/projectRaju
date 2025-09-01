@@ -1,0 +1,45 @@
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.Application\bin\Debug\net9.0\InventarioRaju.Application.deps.json
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.Application\bin\Debug\net9.0\InventarioRaju.Application.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.Application\bin\Debug\net9.0\InventarioRaju.Application.pdb
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.Application\bin\Debug\net9.0\InventarioRaju.Domain.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.Application\bin\Debug\net9.0\InventarioRaju.Domain.pdb
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.Application\obj\Debug\net9.0\InventarioRaju.Application.csproj.AssemblyReference.cache
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.Application\obj\Debug\net9.0\InventarioRaju.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.Application\obj\Debug\net9.0\InventarioRaju.Application.AssemblyInfoInputs.cache
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.Application\obj\Debug\net9.0\InventarioRaju.Application.AssemblyInfo.cs
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.Application\obj\Debug\net9.0\InventarioRaju.Application.csproj.CoreCompileInputs.cache
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.Application\obj\Debug\net9.0\Inventar.38A9B5B1.Up2Date
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.Application\obj\Debug\net9.0\InventarioRaju.Application.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.Application\obj\Debug\net9.0\refint\InventarioRaju.Application.dll
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.Application\obj\Debug\net9.0\InventarioRaju.Application.pdb
+C:\Users\Henry\Downloads\InventarioRaju\InventarioRaju\InventarioRaju.Application\obj\Debug\net9.0\ref\InventarioRaju.Application.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.Application\bin\Debug\net9.0\InventarioRaju.Application.deps.json
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.Application\bin\Debug\net9.0\InventarioRaju.Application.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.Application\bin\Debug\net9.0\InventarioRaju.Application.pdb
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.Application\bin\Debug\net9.0\InventarioRaju.Domain.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.Application\bin\Debug\net9.0\InventarioRaju.Domain.pdb
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.Application\obj\Debug\net9.0\InventarioRaju.Application.csproj.AssemblyReference.cache
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.Application\obj\Debug\net9.0\InventarioRaju.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.Application\obj\Debug\net9.0\InventarioRaju.Application.AssemblyInfoInputs.cache
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.Application\obj\Debug\net9.0\InventarioRaju.Application.AssemblyInfo.cs
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.Application\obj\Debug\net9.0\InventarioRaju.Application.csproj.CoreCompileInputs.cache
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.Application\obj\Debug\net9.0\Inventar.38A9B5B1.Up2Date
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.Application\obj\Debug\net9.0\InventarioRaju.Application.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.Application\obj\Debug\net9.0\refint\InventarioRaju.Application.dll
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.Application\obj\Debug\net9.0\InventarioRaju.Application.pdb
+D:\Practicas\Gemini\Docencia\Desarrollo de aplicaciones empresariales II\InventarioRaju\InventarioRaju.Application\obj\Debug\net9.0\ref\InventarioRaju.Application.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.Application\bin\Debug\net9.0\InventarioRaju.Application.deps.json
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.Application\bin\Debug\net9.0\InventarioRaju.Application.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.Application\bin\Debug\net9.0\InventarioRaju.Application.pdb
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.Application\bin\Debug\net9.0\InventarioRaju.Domain.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.Application\bin\Debug\net9.0\InventarioRaju.Domain.pdb
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.Application\obj\Debug\net9.0\InventarioRaju.Application.csproj.AssemblyReference.cache
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.Application\obj\Debug\net9.0\InventarioRaju.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.Application\obj\Debug\net9.0\InventarioRaju.Application.AssemblyInfoInputs.cache
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.Application\obj\Debug\net9.0\InventarioRaju.Application.AssemblyInfo.cs
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.Application\obj\Debug\net9.0\InventarioRaju.Application.csproj.CoreCompileInputs.cache
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.Application\obj\Debug\net9.0\Inventar.38A9B5B1.Up2Date
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.Application\obj\Debug\net9.0\InventarioRaju.Application.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.Application\obj\Debug\net9.0\refint\InventarioRaju.Application.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.Application\obj\Debug\net9.0\InventarioRaju.Application.pdb
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.Application\obj\Debug\net9.0\ref\InventarioRaju.Application.dll

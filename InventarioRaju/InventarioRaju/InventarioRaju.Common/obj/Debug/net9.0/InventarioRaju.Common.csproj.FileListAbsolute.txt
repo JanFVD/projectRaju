@@ -1,0 +1,11 @@
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.Common\bin\Debug\net9.0\InventarioRaju.Common.deps.json
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.Common\bin\Debug\net9.0\InventarioRaju.Common.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.Common\bin\Debug\net9.0\InventarioRaju.Common.pdb
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.Common\obj\Debug\net9.0\InventarioRaju.Common.GeneratedMSBuildEditorConfig.editorconfig
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.Common\obj\Debug\net9.0\InventarioRaju.Common.AssemblyInfoInputs.cache
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.Common\obj\Debug\net9.0\InventarioRaju.Common.AssemblyInfo.cs
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.Common\obj\Debug\net9.0\InventarioRaju.Common.csproj.CoreCompileInputs.cache
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.Common\obj\Debug\net9.0\InventarioRaju.Common.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.Common\obj\Debug\net9.0\refint\InventarioRaju.Common.dll
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.Common\obj\Debug\net9.0\InventarioRaju.Common.pdb
+D:\labs\PROYECTO TESIS\InventarioRaju\InventarioRaju.Common\obj\Debug\net9.0\ref\InventarioRaju.Common.dll

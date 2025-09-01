@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "InventarioRaju.Common/1.0.0": {
+        "runtime": {
+          "InventarioRaju.Common.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "InventarioRaju.Common/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

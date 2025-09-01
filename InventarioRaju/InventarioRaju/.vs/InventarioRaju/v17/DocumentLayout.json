@@ -1,0 +1,90 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\labs\\PROYECTO TESIS\\InventarioRaju\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB789B8-9A90-4CA3-A8B6-1DAC16A53EE4}|InventarioRaju.UI\\InventarioRaju.UI.csproj|d:\\labs\\proyecto tesis\\inventarioraju\\inventarioraju.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB789B8-9A90-4CA3-A8B6-1DAC16A53EE4}|InventarioRaju.UI\\InventarioRaju.UI.csproj|solutionrelative:inventarioraju.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6232AA6F-831B-42F9-B811-983608E7EB6C}|InventarioRaju.Domain\\InventarioRaju.Domain.csproj|d:\\labs\\proyecto tesis\\inventarioraju\\inventarioraju.domain\\entities\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6232AA6F-831B-42F9-B811-983608E7EB6C}|InventarioRaju.Domain\\InventarioRaju.Domain.csproj|solutionrelative:inventarioraju.domain\\entities\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB789B8-9A90-4CA3-A8B6-1DAC16A53EE4}|InventarioRaju.UI\\InventarioRaju.UI.csproj|d:\\labs\\proyecto tesis\\inventarioraju\\inventarioraju.ui\\usuarioui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB789B8-9A90-4CA3-A8B6-1DAC16A53EE4}|InventarioRaju.UI\\InventarioRaju.UI.csproj|solutionrelative:inventarioraju.ui\\usuarioui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "D:\\labs\\PROYECTO TESIS\\InventarioRaju\\InventarioRaju.Domain\\Entities\\Categoria.cs",
+              "RelativeDocumentMoniker": "InventarioRaju.Domain\\Entities\\Categoria.cs",
+              "ToolTip": "D:\\labs\\PROYECTO TESIS\\InventarioRaju\\InventarioRaju.Domain\\Entities\\Categoria.cs",
+              "RelativeToolTip": "InventarioRaju.Domain\\Entities\\Categoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T01:42:03.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\labs\\PROYECTO TESIS\\InventarioRaju\\InventarioRaju.UI\\Program.cs",
+              "RelativeDocumentMoniker": "InventarioRaju.UI\\Program.cs",
+              "ToolTip": "D:\\labs\\PROYECTO TESIS\\InventarioRaju\\InventarioRaju.UI\\Program.cs",
+              "RelativeToolTip": "InventarioRaju.UI\\Program.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAQwFUAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T23:42:34.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsuarioUI.cs",
+              "DocumentMoniker": "D:\\labs\\PROYECTO TESIS\\InventarioRaju\\InventarioRaju.UI\\UsuarioUI.cs",
+              "RelativeDocumentMoniker": "InventarioRaju.UI\\UsuarioUI.cs",
+              "ToolTip": "D:\\labs\\PROYECTO TESIS\\InventarioRaju\\InventarioRaju.UI\\UsuarioUI.cs",
+              "RelativeToolTip": "InventarioRaju.UI\\UsuarioUI.cs",
+              "ViewState": "AgIAAKsAAAAAAAAAAAAkwIcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T23:38:11.526Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
